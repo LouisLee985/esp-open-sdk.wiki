@@ -62,8 +62,8 @@ COPY --from=builder /build/esp-open-sdk/xtensa-lx106-elf /opt/xtensa-lx106-elf
 ENV PATH /opt/xtensa-lx106-elf/bin:$PATH
 ```
 ---
-
-```
+3. Create a file `crosstool-NG-configure.patch` with following content:
+```patch
 diff --git a/crosstool-NG/configure.ac b/crosstool-NG/configure.ac
 index 5d512fe8..bf9c30f3 100644
 --- a/crosstool-NG/configure.ac
@@ -78,7 +78,22 @@ index 5d512fe8..bf9c30f3 100644
          [AC_MSG_RESULT([no])
           AC_MSG_ERROR([could not find bash >= 3.1])])])
 ```
-<span class="aclass">some text</span>
+3. Create a file `crosstool-NG-configure.patch` with following content:
+```patch
+diff --git a/crosstool-NG/configure.ac b/crosstool-NG/configure.ac
+index 5d512fe8..bf9c30f3 100644
+--- a/crosstool-NG/configure.ac
++++ b/crosstool-NG/configure.ac
+@@ -190,7 +190,7 @@ AC_CACHE_VAL([ac_cv_path__BASH],
+ AC_CACHE_CHECK([for bash >= 3.1], [ac_cv_path__BASH],
+     [AC_PATH_PROGS_FEATURE_CHECK([_BASH], [bash],
+         [[_BASH_ver=$($ac_path__BASH --version 2>&1 \
+-                     |$EGREP '^GNU bash, version (3\.[1-9]|4)')
++                     |$EGREP '^GNU bash, version (3\.[1-9]|[4-9])')
+           test -n "$_BASH_ver" && ac_cv_path__BASH=$ac_path__BASH ac_path__BASH_found=:]],
+         [AC_MSG_RESULT([no])
+          AC_MSG_ERROR([could not find bash >= 3.1])])])
+```
 ---
 <br>1.　https://github.com/maximkulkin/esp-homekit-demo/wiki/Build-instructions-ESP8266-(Docker)
 <br>2.　https://github.com/pfalcon/esp-open-sdk/pull/391
