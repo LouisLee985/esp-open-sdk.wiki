@@ -1,5 +1,5 @@
 Ubuntu22.04
-.profile
+<br>.profile
 
 ```shell
 sed -i '$a\\n\export PATH="$HOME/esp-open-sdk/xtensa-lx106-elf/bin/:$PATH"' ~/.profile
