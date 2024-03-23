@@ -17,7 +17,7 @@
 ```
 
 ```shell
-cd ~;\
+cd ~ ; \
 git clone --recursive https://github.com/Superhouse/esp-open-rtos.git
 ```
 
