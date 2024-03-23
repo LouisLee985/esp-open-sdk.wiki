@@ -24,8 +24,7 @@ mv /esp-homekit-demo/wifi.h.sample /esp-homekit-demo/wifi.h
 ```
 
 ---
-
-<br>.profile
+.profile
 
 ```shell
 echo -e \\n'export PATH="$HOME/esp-open-sdk/xtensa-lx106-elf/bin/:$PATH"' >>~/.profile
