@@ -16,7 +16,8 @@
  make toolchain esptool libhal STANDALONE=n
 ```
 
-```
+```shell
+cd ~;\
 git clone --recursive https://github.com/Superhouse/esp-open-rtos.git
 ```
 
