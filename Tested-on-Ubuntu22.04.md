@@ -19,7 +19,8 @@
 ```shell
 cd ~ ; \
 git clone --recursive https://github.com/Superhouse/esp-open-rtos.git;\
-git clone --recurse-submodules https://github.com/maximkulkin/esp-homekit-demo.git
+git clone --recurse-submodules https://github.com/maximkulkin/esp-homekit-demo.git;\
+mv /esp-homekit-demo/wifi.h.sample /esp-homekit-demo/wifi.h
 ```
 
 ---
