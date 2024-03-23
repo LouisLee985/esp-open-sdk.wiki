@@ -8,7 +8,8 @@
       sed git unzip bash help2man wget bzip2 libtool-bin "
 ```
 
-```shell	
+```shell
+cd ~ ; \	
  git clone --recursive https://github.com/LouisLee985/esp-open-sdk.git ; \
  cd esp-open-sdk/esptool ; \
  git checkout v1.3 ; \
