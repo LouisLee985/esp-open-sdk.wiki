@@ -30,6 +30,7 @@ echo '#define WIFI_PASSWORD "mypassword"' >>wifi.h
 ```shell
 echo -e \\n'export PATH="$HOME/esp-open-sdk/xtensa-lx106-elf/bin/:$PATH"' >>~/.profile
 echo -e \\n'export SDK_PATH="$HOME/esp-open-rtos$SDK_PATH"' >>~/.profile
+source ~/.profile
 ```
 
 /etc/profile
@@ -39,10 +40,6 @@ echo -e \\\n'export PATH=\"\$HOME/esp-open-sdk/xtensa-lx106-elf/bin/:\$PATH\"' >
 echo -e \\\n'export SDK_PATH=\"\$HOME/esp-open-rtos\$SDK_PATH\"' >>~/../../etc/profile;\
 "
 source ~/../../etc/profile
-```
----
-```shell
-reboot
 ```
 ---
 ```shell
