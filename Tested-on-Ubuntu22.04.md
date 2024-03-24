@@ -39,6 +39,9 @@ echo -e \\\n'export PATH=\"\$HOME/esp-open-sdk/xtensa-lx106-elf/bin/:\$PATH\"' >
 echo -e \\\n'export SDK_PATH=\"\$HOME/esp-open-rtos\$SDK_PATH\"' >>~/../../etc/profile;\
 "
 ```
+```shell
+reboot
+```
 ---
 ```shell
 make -C ~/esp-homekit-demo/examples/sonoff_basic all
