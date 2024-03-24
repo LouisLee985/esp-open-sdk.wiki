@@ -42,7 +42,7 @@ su -c " echo -e \\\n'export PATH=\"\$HOME/esp-open-sdk/xtensa-lx106-elf/bin/:\$P
 su -c " \
 echo -e \\\n'export PATH=\"\$HOME/esp-open-sdk/xtensa-lx106-elf/bin/:\$PATH\"' >>~/../../etc/profile;\
 echo -e \\\n'export SDK_PATH=\"\$HOME/esp-open-rtos\$SDK_PATH\"' >>~/../../etc/profile;\
-source ~/../../etc/profile;\
+. ~/../../etc/profile;\
 "
 ```
 ---
