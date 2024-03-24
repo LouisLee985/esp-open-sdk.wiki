@@ -1,5 +1,4 @@
 esp-sdk-dockerfile<br>
-
 ```
 FROM ubuntu:22.04 as builder
 
@@ -45,22 +44,3 @@ docker build . -f esp-sdk-dockerfile -t esp-sdk
 <br>1.  https://github.com/LouisLee985/esp-open-sdk/wiki
 <br>2.　https://github.com/maximkulkin/esp-homekit-demo/wiki/Build-instructions-ESP8266-(Docker)
 <br>3.　https://github.com/pfalcon/esp-open-sdk/pull/391
-
-
-
-Ubuntu22.04
-<br>.profile
-
-```shell
-sed -i '$a\\n\export PATH="$HOME/esp-open-sdk/xtensa-lx106-elf/bin/:$PATH"' ~/.profile
-sed -i '$a\\n\export SDK_PATH="$HOME/esp-open-rtos$SDK_PATH"' ~/.profile
-
-sed -i '$a\\n\export PATH="$HOME/esp-open-sdk/xtensa-lx106-elf/bin/:$PATH"\ \n\
-export SDK_PATH="$HOME/esp-open-rtos$SDK_PATH"' ~/.profile
-```
-
-/etc/profile
-```
-sed -i '$a\\n\export SDK_PATH="$HOME/esp-open-rtos$SDK_PATH"' ~/../../etc/profile 
-sed -i '$a\\n\export PATH="$HOME/esp-open-sdk/xtensa-lx106-elf/bin/:$PATH"' ~/../../etc/profile 
-```
