@@ -30,7 +30,6 @@ mv ~/esp-homekit-demo/wifi.h.sample ~/esp-homekit-demo/wifi.h
 ```shell
 echo -e \\n'export PATH="$HOME/esp-open-sdk/xtensa-lx106-elf/bin/:$PATH"' >>~/.profile
 echo -e \\n'export SDK_PATH="$HOME/esp-open-rtos$SDK_PATH"' >>~/.profile
-source ~/.profile
 ```
 
 /etc/profile
@@ -42,7 +41,6 @@ su -c " echo -e \\\n'export PATH=\"\$HOME/esp-open-sdk/xtensa-lx106-elf/bin/:\$P
 su -c " \
 echo -e \\\n'export PATH=\"\$HOME/esp-open-sdk/xtensa-lx106-elf/bin/:\$PATH\"' >>~/../../etc/profile;\
 echo -e \\\n'export SDK_PATH=\"\$HOME/esp-open-rtos\$SDK_PATH\"' >>~/../../etc/profile;\
-. ~/../../etc/profile;\
 "
 ```
 ---
