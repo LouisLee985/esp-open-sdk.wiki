@@ -1,8 +1,7 @@
-
 ```shell
- su -c " \
- apt update ; \
- apt install -y make unrar-free autoconf automake libtool gcc g++ gperf \
+su -c " \
+apt update ; \
+apt install -y make unrar-free autoconf automake libtool gcc g++ gperf \
       flex bison texinfo gawk ncurses-dev libexpat-dev \
       python3-dev python3 python3-serial python-is-python3 \
       sed git unzip bash help2man wget bzip2 libtool-bin "
@@ -20,14 +19,14 @@ make toolchain esptool libhal STANDALONE=n
 ```shell
 cd ~ ; \
 git clone --recursive https://github.com/Superhouse/esp-open-rtos.git;\
-git clone --recurse-submodules https://github.com/maximkulkin/esp-homekit-demo.git;\
-echo '#define WIFI_SSID "mywifi"' >wifi.h ;\
+git clone --recurse-submodules https://github.com/maximkulkin/esp-homekit-demo.git
+```
+```shell
+echo '#define WIFI_SSID "mywifi"' >wifi.h
 echo '#define WIFI_PASSWORD "mypassword"' >>wifi.h
 ```
-
 ---
 .profile
-
 ```shell
 echo -e \\n'export PATH="$HOME/esp-open-sdk/xtensa-lx106-elf/bin/:$PATH"' >>~/.profile
 echo -e \\n'export SDK_PATH="$HOME/esp-open-rtos$SDK_PATH"' >>~/.profile
