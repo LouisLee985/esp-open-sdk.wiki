@@ -1,5 +1,5 @@
 Welcome to the esp-open-sdk wiki!
-<br>FROM：
+<br>From：
 <a href="https://github.com/pfalcon/esp-open-sdk">pfalcon/esp-open-sdk</a>
 <br>
 
