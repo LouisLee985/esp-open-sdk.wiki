@@ -22,8 +22,8 @@ git clone --recursive https://github.com/Superhouse/esp-open-rtos.git;\
 git clone --recurse-submodules https://github.com/maximkulkin/esp-homekit-demo.git
 ```
 ```shell
-echo '#define WIFI_SSID "mywifi"' >wifi.h
-echo '#define WIFI_PASSWORD "mypassword"' >>wifi.h
+echo '#define WIFI_SSID "mywifi"' >~/esp-homekit-demo/wifi.h
+echo '#define WIFI_PASSWORD "mypassword"' >>~/esp-homekit-demo/wifi.h
 ```
 ---
 .profile
