@@ -1,9 +1,3 @@
-# esp-open-sdk
-forked from 
-<a href="https://github.com/pfalcon/esp-open-sdk">pfalcon/esp-open-sdk</a>
-<br>
-
-## Tested on Docker
 esp-sdk-dockerfile<br>
 
 ```
