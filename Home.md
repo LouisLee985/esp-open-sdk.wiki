@@ -2,3 +2,6 @@ Welcome to the esp-open-sdk wiki!
 <br>FROM：
 <a href="https://github.com/pfalcon/esp-open-sdk">pfalcon/esp-open-sdk</a>
 <br>
+
+<br>2.　https://github.com/maximkulkin/esp-homekit-demo/wiki/Build-instructions-ESP8266-(Docker)
+<br>3.　https://github.com/pfalcon/esp-open-sdk/pull/391
