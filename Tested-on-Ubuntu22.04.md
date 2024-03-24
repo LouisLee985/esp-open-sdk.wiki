@@ -42,3 +42,6 @@ su -c " echo -e \\\n'export PATH=\"\$HOME/esp-open-sdk/xtensa-lx106-elf/bin/:\$P
 ```
 make -C ~/esp-homekit-demo/examples/sonoff_basic all
 ```
+```shell
+make -C /esp-homekit-demo/examples/sonoff_basic clean
+```
