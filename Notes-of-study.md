@@ -44,7 +44,7 @@ if index_write_flash != -1:
 <p>
 <li>Platformio auto upload:</li>
 .platformio\platforms\espressif8266\builder\main.py
-<br>Change line:319
+<br>Add line:319
     
 ```py
 UPLOADERFLAGS=[
