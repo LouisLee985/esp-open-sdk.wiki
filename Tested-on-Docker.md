@@ -40,6 +40,7 @@ ENV PATH /opt/xtensa-lx106-elf/bin:$PATH
 ```
 docker build . -f esp-sdk-dockerfile -t esp-sdk
 ```
+---
 ```shell
 docker run -it --rm --name esp-open-sdk esp-sdk /bin/bash
 ```
