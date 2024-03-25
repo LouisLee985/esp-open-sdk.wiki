@@ -49,4 +49,8 @@ git clone --recursive https://github.com/Superhouse/esp-open-rtos.git ; \
 git clone --recurse-submodules https://github.com/maximkulkin/esp-homekit-demo.git ; \
 export SDK_PATH="/esp-open-rtos"
 ```
+```shell
+echo '#define WIFI_SSID "mywifi"' >/esp-homekit-demo/wifi.h
+echo '#define WIFI_PASSWORD "mypassword"' >>/esp-homekit-demo/wifi.h
+```
 <br>1.  https://github.com/LouisLee985/esp-open-sdk/wiki
