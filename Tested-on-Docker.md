@@ -46,6 +46,10 @@ docker build . -f esp-sdk-dockerfile -t esp-sdk
 ```shell
 docker run -it --rm --name esp-open-sdk esp-sdk /bin/bash
 ```
+```shell
+cd /esp-homekit-demo;\
+git submodule update --init --recursive
+```
 ---
 ### esp-homekit-demo
 ```shell
