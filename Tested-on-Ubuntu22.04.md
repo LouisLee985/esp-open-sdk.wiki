@@ -47,21 +47,6 @@ or
 echo -e '#define WIFI_SSID "mywifi"\n#define WIFI_PASSWORD "mypassword"' >~/esp-homekit-demo/wifi.h
 ```
 ---
-.profile
-```shell
-echo -e \\n'export PATH="$HOME/esp-open-sdk/xtensa-lx106-elf/bin/:$PATH"' >>~/.profile
-echo -e \\n'export SDK_PATH="$HOME/esp-open-rtos$SDK_PATH"' >>~/.profile
-source ~/.profile
-```
-or&emsp;&emsp;/etc/profile
-```shell
-su -c " \
-echo -e \\\n'export PATH=\"\$HOME/esp-open-sdk/xtensa-lx106-elf/bin/:\$PATH\"' >>~/../../etc/profile;\
-echo -e \\\n'export SDK_PATH=\"\$HOME/esp-open-rtos\$SDK_PATH\"' >>~/../../etc/profile;\
-"
-source ~/../../etc/profile
-```
----
 ```shell
 make -C ~/esp-homekit-demo/examples/sonoff_basic all
 ```
