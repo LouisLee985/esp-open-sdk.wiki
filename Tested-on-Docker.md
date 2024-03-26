@@ -69,10 +69,5 @@ git clone -b HAA_11.9.1 https://github.com/RavenSystem/esp-homekit-devices.git
 ```shell
 sed -i '/FLASH_SIZE = 1/c\FLASH_SIZE = 2' /esp-homekit-devices/devices/HAA/Makefile
 sed -i '/ESPTOOL_ARGS=-fs $(FLASH_SIZE)MB -fm $(FLASH_MODE) -ff $(FLASH_SPEED)m/c\ESPTOOL_ARGS=-fs $(FLASH_SIZE)m -fm $(FLASH_MODE) -ff $(FLASH_SPEED)m' /esp-homekit-devices/sdk/esp-open-rtos-rsf/parameters.mk
-:<<!
-sed -i '/ESPTOOL_ARGS=-fs $(FLASH_SIZE)MB -fm $(FLASH_MODE) -ff $(FLASH_SPEED)m/c\ \
-ESPTOOL_ARGS=-fs $(FLASH_SIZE)m -fm $(FLASH_MODE) -ff $(FLASH_SPEED)m' \
-/esp-homekit-devices/sdk/esp-open-rtos-rsf/parameters.mk
-!
 ```
 <br>1.  https://github.com/LouisLee985/esp-open-sdk/wiki
