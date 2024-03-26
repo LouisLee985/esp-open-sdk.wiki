@@ -1,4 +1,4 @@
-## esp-sdk-dockerfile Build<br>
+## esp-sdk-dockerfile and build<br>
 ```dockerfile
 FROM ubuntu:22.04 as builder
 
