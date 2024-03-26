@@ -6,7 +6,6 @@ apt update && apt install -y \
       python3-dev python3 python3-serial python-is-python3 \
       sed git unzip bash help2man wget bzip2 libtool-bin "
 ```
-
 ```shell
 cd ~ ; \	
 git clone --recursive https://github.com/LouisLee985/esp-open-sdk.git ; \
