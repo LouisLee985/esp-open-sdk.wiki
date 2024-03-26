@@ -19,6 +19,22 @@ make toolchain esptool libhal STANDALONE=n
 ```shell
 cd ~ ; \
 git clone --recursive https://github.com/Superhouse/esp-open-rtos.git;\
+.profile
+```shell
+echo -e \\n'export PATH="$HOME/esp-open-sdk/xtensa-lx106-elf/bin/:$PATH"' >>~/.profile
+echo -e \\n'export SDK_PATH="$HOME/esp-open-rtos$SDK_PATH"' >>~/.profile
+source ~/.profile
+```
+or&emsp;&emsp;/etc/profile
+```shell
+su -c " \
+echo -e \\\n'export PATH=\"\$HOME/esp-open-sdk/xtensa-lx106-elf/bin/:\$PATH\"' >>~/../../etc/profile;\
+echo -e \\\n'export SDK_PATH=\"\$HOME/esp-open-rtos\$SDK_PATH\"' >>~/../../etc/profile;\
+"
+source ~/../../etc/profile
+```
+```
+```
 git clone --recurse-submodules https://github.com/maximkulkin/esp-homekit-demo.git
 ```
 ```shell
