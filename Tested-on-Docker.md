@@ -62,4 +62,7 @@ make
 !
 ```
 ---
+```shell
+git clone -b HAA_11.9.1 https://github.com/RavenSystem/esp-homekit-devices.git
+```
 <br>1.  https://github.com/LouisLee985/esp-open-sdk/wiki
