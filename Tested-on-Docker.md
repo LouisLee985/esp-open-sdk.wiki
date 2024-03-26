@@ -62,4 +62,5 @@ cd /esp-homekit-demo/examples/sonoff_basic ; \
 make
 !
 ```
+---
 <br>1.  https://github.com/LouisLee985/esp-open-sdk/wiki
