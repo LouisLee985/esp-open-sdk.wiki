@@ -53,4 +53,13 @@ export SDK_PATH="/opt/esp-open-rtos"
 echo '#define WIFI_SSID "mywifi"' >/esp-homekit-demo/wifi.h
 echo '#define WIFI_PASSWORD "mypassword"' >>/esp-homekit-demo/wifi.h
 ```
+```shell
+make -C /esp-homekit-demo/examples/sonoff_basic all
+
+# or
+:<<!
+cd /esp-homekit-demo/examples/sonoff_basic
+make
+!
+```
 <br>1.  https://github.com/LouisLee985/esp-open-sdk/wiki
