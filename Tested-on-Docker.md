@@ -58,7 +58,7 @@ make -C /esp-homekit-demo/examples/sonoff_basic all
 
 # or
 :<<!
-cd /esp-homekit-demo/examples/sonoff_basic
+cd /esp-homekit-demo/examples/sonoff_basic ; \
 make
 !
 ```
