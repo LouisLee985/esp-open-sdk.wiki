@@ -42,11 +42,12 @@ RUN git clone --recurse-submodules https://github.com/Superhouse/esp-open-rtos.g
 docker build . -f esp-sdk-dockerfile -t esp-sdk
 ```
 ---
+## Run container
 ```shell
 docker run -it --rm --name esp-open-sdk esp-sdk /bin/bash
 ```
 ---
-## esp-homekit-demo
+### esp-homekit-demo
 ```shell
 git clone --recurse-submodules https://github.com/maximkulkin/esp-homekit-demo.git ; \
 export SDK_PATH="/opt/esp-open-rtos"
@@ -64,7 +65,7 @@ make
 !
 ```
 ---
-## HAA of RavenSystem/esp-homekit-devices
+### HAA of RavenSystem/esp-homekit-devices
 ```shell
 git clone -b HAA_11.9.1 https://github.com/RavenSystem/esp-homekit-devices.git
 ```
