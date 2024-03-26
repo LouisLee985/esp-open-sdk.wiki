@@ -38,7 +38,7 @@ ENV PATH /opt/xtensa-lx106-elf/bin:$PATH
 
 RUN git clone --recurse-submodules https://github.com/Superhouse/esp-open-rtos.git /opt/esp-open-rtos
 ```
-```docker
+```shell
 docker build . -f esp-sdk-dockerfile -t esp-sdk
 ```
 ---
