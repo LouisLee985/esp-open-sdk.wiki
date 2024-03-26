@@ -55,7 +55,6 @@ echo '#define WIFI_PASSWORD "mypassword"' >>/esp-homekit-demo/wifi.h
 ```
 ```shell
 make -C /esp-homekit-demo/examples/sonoff_basic all
-
 # or
 :<<!
 cd /esp-homekit-demo/examples/sonoff_basic ; \
