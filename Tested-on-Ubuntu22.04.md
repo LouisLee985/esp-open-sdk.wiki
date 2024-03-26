@@ -34,7 +34,7 @@ echo -e \\\n'export SDK_PATH=\"\$HOME/esp-open-rtos\$SDK_PATH\"' >>~/../../etc/p
 "
 source ~/../../etc/profile
 ```
-
+---
 ```shell
 git clone --recurse-submodules https://github.com/maximkulkin/esp-homekit-demo.git
 ```
