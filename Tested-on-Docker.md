@@ -1,5 +1,5 @@
 esp-sdk-dockerfile<br>
-```
+```dockerfile
 FROM ubuntu:22.04 as builder
 
 RUN groupadd -g 1000 docker && useradd docker -u 1000 -g 1000 -s /bin/bash -d /build
@@ -35,6 +35,10 @@ RUN DEBIAN_FRONTEND=noninteractive apt update && \
 
 COPY --from=builder /build/esp-open-sdk/xtensa-lx106-elf /opt/xtensa-lx106-elf
 ENV PATH /opt/xtensa-lx106-elf/bin:$PATH
+
+RUN git clone --recurse-submodules https://github.com/Superhouse/esp-open-rtos.git /opt/esp-open-rtos
+
+ENV SDK_PATH /opt/esp-open-rtos:$SDK_PATH
 ```
 
 ```
