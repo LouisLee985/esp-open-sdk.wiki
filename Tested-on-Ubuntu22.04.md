@@ -22,6 +22,7 @@ git clone --recursive https://github.com/Superhouse/esp-open-rtos.git
 ```
 Edit &emsp;&emsp;~/.profile
 ```shell
+# Set PATH environment variable in ~/.profile
 echo -e \\n'export PATH="$HOME/esp-open-sdk/xtensa-lx106-elf/bin/:$PATH"' >>~/.profile
 echo -e \\n'export SDK_PATH="$HOME/esp-open-rtos$SDK_PATH"' >>~/.profile
 source ~/.profile
