@@ -47,10 +47,7 @@ docker build . -f esp-sdk-dockerfile -t esp-sdk
 docker run -it --rm --name esp-open-sdk esp-sdk /bin/bash
 ```
 ```shell
-:<<!
-cd /opt/esp-open-rtos ; \
-git submodule update --init --recursive
-!
+# cd /opt/esp-open-rtos ; git submodule update --init --recursive ; cd /
 ```
 ---
 ### esp-homekit-demo
