@@ -48,7 +48,7 @@ docker run -it --rm --name esp-open-sdk esp-sdk /bin/bash
 ```
 ```shell
 git clone --recurse-submodules https://github.com/maximkulkin/esp-homekit-demo.git ; \
-export SDK_PATH="opt/esp-open-rtos"
+export SDK_PATH="/opt/esp-open-rtos"
 ```
 ```shell
 echo '#define WIFI_SSID "mywifi"' >/esp-homekit-demo/wifi.h
