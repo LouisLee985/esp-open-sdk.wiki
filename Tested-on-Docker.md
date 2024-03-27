@@ -48,7 +48,7 @@ docker build . -f esp-sdk-dockerfile -t esp-sdk
 docker run -it --rm --name esp-open-sdk esp-sdk /bin/bash
 ```
 ---
-### esp-homekit-demo
+### [esp-homekit-demo](https://github.com/maximkulkin/esp-homekit-demo)
 ```shell
 git clone --recurse-submodules https://github.com/Superhouse/esp-open-rtos.git /opt/esp-open-rtos
 ```
