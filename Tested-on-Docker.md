@@ -64,7 +64,7 @@ echo '#define WIFI_PASSWORD "mypassword"' >>/esp-homekit-demo/wifi.h
 make -C /esp-homekit-demo/examples/led all
 ```
 ---
-### HAA of RavenSystem/esp-homekit-devices
+### [HAA of RavenSystem/esp-homekit-devices](https://github.com/RavenSystem/esp-homekit-devices)
 ```shell
 git clone -b HAA_11.9.1 https://github.com/RavenSystem/esp-homekit-devices.git
 ```
