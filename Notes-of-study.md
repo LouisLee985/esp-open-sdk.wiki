@@ -115,3 +115,23 @@ to:
 <h3>QR Code</h3>
 <a href="https://project-chip.github.io/connectedhomeip/qrcode.html?data=X-HM://00KVW5QWXAAAA">X-HM://00KVW5QWXAAAA</a>
 </p>
+
+```shell
+cd /esp-homekit-demo;\
+git submodule update --init --recursive;\
+cd /
+```
+```shell
+# mv /esp-homekit-demo/wifi.h.sample /esp-homekit-demo/wifi.h
+# cp /esp-homekit-demo/wifi.h.sample /esp-homekit-demo/wifi.h
+```
+```shell
+docker system prune -a
+```
+```shell
+docker build . -f esp-sdk-dockerfile -t esp-sdk:0.1  --no-cache
+```
+
+
+
+
