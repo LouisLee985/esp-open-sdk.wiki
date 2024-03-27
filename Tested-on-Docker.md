@@ -62,10 +62,10 @@ echo '#define WIFI_SSID "mywifi"' >/esp-homekit-demo/wifi.h
 echo '#define WIFI_PASSWORD "mypassword"' >>/esp-homekit-demo/wifi.h
 ```
 ```shell
-make -C /esp-homekit-demo/examples/sonoff_basic all
+make -C /esp-homekit-demo/examples/led all
 # or
 :<<!
-cd /esp-homekit-demo/examples/sonoff_basic ; \
+cd /esp-homekit-demo/examples/led ; \
 make
 !
 ```
