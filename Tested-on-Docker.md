@@ -51,7 +51,6 @@ docker run -it --rm --name esp-open-sdk esp-sdk /bin/bash
 ### esp-homekit-demo
 ```shell
 git clone --recurse-submodules https://github.com/Superhouse/esp-open-rtos.git /opt/esp-open-rtos
-# git submodule update --init --recursive
 ```
 ```shell
 git clone --recurse-submodules https://github.com/maximkulkin/esp-homekit-demo.git && \
@@ -63,11 +62,6 @@ echo '#define WIFI_PASSWORD "mypassword"' >>/esp-homekit-demo/wifi.h
 ```
 ```shell
 make -C /esp-homekit-demo/examples/led all
-# or
-:<<!
-cd /esp-homekit-demo/examples/led ; \
-make
-!
 ```
 ---
 ### HAA of RavenSystem/esp-homekit-devices
