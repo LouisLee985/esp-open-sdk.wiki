@@ -8,7 +8,5 @@ Welcome to the [esp-open-sdk](https://github.com/pfalcon/esp-open-sdk) wiki!
 <br>
 
 ---
-
->  https://github.com/maximkulkin/esp-homekit-demo/wiki/Build-instructions-ESP8266-(Docker)
-
->  https://github.com/pfalcon/esp-open-sdk/pull/391
+* https://github.com/maximkulkin/esp-homekit-demo/wiki/Build-instructions-ESP8266-(Docker)
+* https://github.com/pfalcon/esp-open-sdk/pull/391
