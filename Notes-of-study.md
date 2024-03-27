@@ -134,6 +134,11 @@ docker build . -f esp-sdk-dockerfile -t esp-sdk:0.1  --no-cache
 ```shell
 docker exec -it esp-open-sdk /bin/bash
 ```
+```shell
+cd /esp-homekit-demo/examples/led ; \
+make
+```
+
 
 
 
