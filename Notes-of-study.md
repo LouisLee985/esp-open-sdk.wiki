@@ -138,6 +138,9 @@ docker exec -it esp-open-sdk /bin/bash
 cd /esp-homekit-demo/examples/led ; \
 make
 ```
+```shell
+docker run -it --rm --name esp-open-sdk esp-sdk /bin/bash
+```
 
 
 
