@@ -54,7 +54,7 @@ git clone --recurse-submodules https://github.com/Superhouse/esp-open-rtos.git /
 # git submodule update --init --recursive
 ```
 ```shell
-git clone --recurse-submodules https://github.com/maximkulkin/esp-homekit-demo.git ; \
+git clone --recurse-submodules https://github.com/maximkulkin/esp-homekit-demo.git && \
 export SDK_PATH="/opt/esp-open-rtos"
 ```
 ```shell
