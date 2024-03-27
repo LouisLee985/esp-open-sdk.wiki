@@ -9,4 +9,4 @@ Welcome to the [esp-open-sdk](https://github.com/pfalcon/esp-open-sdk) wiki!
 
 ---
 * [Build instructions](https://github.com/maximkulkin/esp-homekit-demo/wiki/Build-instructions)
-* https://github.com/pfalcon/esp-open-sdk/pull/391
+* [Fix ubuntu 21.10 build #391](https://github.com/pfalcon/esp-open-sdk/pull/391)
