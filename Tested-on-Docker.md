@@ -48,6 +48,7 @@ docker build . -f esp-sdk-dockerfile -t esp-sdk
 docker run -it --rm --name esp-open-sdk esp-sdk /bin/bash
 ```
 ```shell
+git clone --recurse-submodules https://github.com/Superhouse/esp-open-rtos.git /opt/esp-open-rtos
 # cd /opt/esp-open-rtos && git submodule update --init --recursive ; cd /
 ```
 ---
