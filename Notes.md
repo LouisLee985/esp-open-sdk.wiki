@@ -10,8 +10,8 @@
 ```
 
 2.&emsp;[erase_before_upload.py](https://community.platformio.org/t/erase-flash-before-upload-in-debug-mode/23703/5)
-    
-```py
+   Edit platformio.ini 
+```ini
 [env:esp32dev]
 platform = espressif32
 board = esp32dev
