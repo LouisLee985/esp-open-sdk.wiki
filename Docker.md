@@ -40,7 +40,7 @@ ENV PATH /opt/xtensa-lx106-elf/bin:$PATH
 # ENV SDK_PATH /opt/esp-open-rtos$SDK_PATH
 ```
 ```shell
-docker build . -f esp-sdk-dockerfile -t esp-sdk:0.1
+docker build . -f esp-sdk-dockerfile -t esp-sdk:0.1 --no-cache
 ```
 ---
 ## Run container
