@@ -18,7 +18,7 @@ board = esp32dev
 framework = arduino
 extra_scripts = erase_before_upload.py
 ```
-Creat [erase_before_upload.py](https://community.platformio.org/t/erase-flash-before-upload-in-debug-mode/23703/5)in the root project folder
+Creat [erase_before_upload.py](https://community.platformio.org/t/erase-flash-before-upload-in-debug-mode/23703/5) in the root project folder
     
 ```py
 Import("env")
