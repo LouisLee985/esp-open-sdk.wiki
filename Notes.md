@@ -1,6 +1,6 @@
 <ol>
 <p><h3>Note:</h3>
-<li>modify [printfs via macro](https://stackoverflow.com/questions/15549893/modify-printfs-via-macro-to-include-file-and-line-number-information) to include file</li>
+<li>modify  [printfs via macro](https://stackoverflow.com/questions/15549893/modify-printfs-via-macro-to-include-file-and-line-number-information)to include file</li>
     
 ```c++
 #define LOG_PRINT(fmt,args...)  printf(("%s,%s,LINE%d: " fmt "\n"),__FILE__,__func__,__LINE__, ##args)
