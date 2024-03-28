@@ -45,7 +45,7 @@ docker build . -f esp-sdk-dockerfile -t esp-sdk:0.1 --no-cache
 ---
 ## Run container
 ```shell
-docker run -it --name esp-open-sdk esp-sdk /bin/bash
+docker run -it --name esp-open-sdk esp-sdk:0.1 /bin/bash
 ```
 ---
 ### [esp-homekit-demo](https://github.com/maximkulkin/esp-homekit-demo)
