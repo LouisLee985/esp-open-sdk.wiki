@@ -8,9 +8,8 @@
 #define LOG_INFO(fmt,...)       printf_P(PSTR("%s,%s,LINE%d: " fmt "\n"),__FILE__,__func__,__LINE__, ##__VA_ARGS__)
 #define MYPRINT(str,args...) printf("%s:%d %s() "str"\n",__FILE__,__LINE__,__func__, ##args)
 ```
-2.&emsp;erase_before_upload 
-Creat [erase_before_upload.py](https://community.platformio.org/t/erase-flash-before-upload-in-debug-mode/23703/5) in the root project folder
-    
+2.&emsp;erase_before_upload<br> 
+  &emsp;&emsp;Creat [erase_before_upload.py](https://community.platformio.org/t/erase-flash-before-upload-in-debug-mode/23703/5) in the root project folder    
 ```py
 Import("env")
 old_uploaderflags = env["UPLOADERFLAGS"]
@@ -22,7 +21,7 @@ if index_write_flash != -1:
     #print("Replaced with: " + str(new_uploaderflags))
     env.Replace(UPLOADERFLAGS=new_uploaderflags)
 ```
-Edit platformio.ini 
+&emsp;&emsp;Edit platformio.ini 
 ```ini
 [env:esp32dev]
 platform = espressif32
