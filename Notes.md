@@ -8,9 +8,7 @@
 #define LOG_INFO(fmt,...)       printf_P(PSTR("%s,%s,LINE%d: " fmt "\n"),__FILE__,__func__,__LINE__, ##__VA_ARGS__)
 #define MYPRINT(str,args...) printf("%s:%d %s() "str"\n",__FILE__,__LINE__,__func__, ##args)
 ```
-
-2.
-   Edit platformio.ini 
+2.&emsp;Edit platformio.ini 
 ```ini
 [env:esp32dev]
 platform = espressif32
