@@ -31,20 +31,8 @@ framework = arduino
 extra_scripts = erase_before_upload.py
 ```
 ***
-3.&emsp;Platformio auto upload:
-.platformio\platforms\espressif8266\builder\main.py
-<br>Add line:319
-    
-```py
-UPLOADERFLAGS=[
-            "--chip", "esp8266",
-            "--port", '"$UPLOAD_PORT"',
-            "--baud", "$UPLOAD_SPEED",
-            "write_flash"            
-        ],
-```
-To:
-    
+3.&emsp;Platformio auto upload<br>
+>&emsp;Edit .platformio\platforms\espressif8266\builder\main.py line:319    
 ```patch
 UPLOADERFLAGS=[
 +++         "--before", "default_reset",
@@ -55,8 +43,8 @@ UPLOADERFLAGS=[
             "write_flash"            
         ],
 ```
- </p>
-</ol>
+***
+
 
 
 <ol>
