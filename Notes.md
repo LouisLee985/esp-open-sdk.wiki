@@ -6,17 +6,15 @@
 ```c++
 #define LOG_PRINT(fmt,args...)  printf(("%s,%s,LINE%d: " fmt "\n"),__FILE__,__func__,__LINE__, ##args)
 #define LOG_INFO(fmt,...)       printf_P(PSTR("%s,%s,LINE%d: " fmt "\n"),__FILE__,__func__,__LINE__, ##__VA_ARGS__)
-```
-
-    
+```    
 ```c++
 #define MYPRINT(str,args...) printf("%s:%d %s() "str"\n",__FILE__,__LINE__,__func__, ##args)
 ```
 </p>
 
 <p>
-<li>erase_before_upload.py</li>
-<a href="https://community.platformio.org/t/erase-flash-before-upload-in-debug-mode/23703/5">https://community.platformio.org/t/erase-flash-before-upload-in-debug-mode/23703/5</a>
+
+2.&emsp;[erase_before_upload.py](https://community.platformio.org/t/erase-flash-before-upload-in-debug-mode/23703/5)
     
 ```py
 [env:esp32dev]
