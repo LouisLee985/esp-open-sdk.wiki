@@ -45,23 +45,23 @@ UPLOADERFLAGS=[
 ***
 ### Issues:
 * 'No Response' after reboot/ssid_off WiFi router
-https://github.com/Mixiaoxiao/Arduino-HomeKit-ESP8266/issues/139
+<br>https://github.com/Mixiaoxiao/Arduino-HomeKit-ESP8266/issues/139
 <br>https://github.com/Mixiaoxiao/Arduino-HomeKit-ESP8266/issues/139#issuecomment-940078639
 <br>https://github.com/Mixiaoxiao/Arduino-HomeKit-ESP8266/issues/139#issuecomment-1040287908
 <br><br>
-<li>How to use the EEPROM flash:</li>
-https://github.com/Mixiaoxiao/Arduino-HomeKit-ESP8266/issues/79#issuecomment-721092920
+* How to use the EEPROM flash:
+<br>https://github.com/Mixiaoxiao/Arduino-HomeKit-ESP8266/issues/79#issuecomment-721092920
 <br><br>
-<li>When building RavenSystem/esp-homekit-devices:</li>
+* When building RavenSystem/esp-homekit-devices:
 esptool elf2image: error: argument --flash_size/-fs: invalid choice: '2' (choose from '4m', '2m', '8m', '16m', '32m', '16m-c1', '32m-c1', '32m-c2')
-<br><br>
-  Change　　esp-homekit-devices/devices/HAA/Makefile　　line:24
 <br>
+> Edit　　esp-homekit-devices/devices/HAA/Makefile　　line:24
     
-```
-    FLASH_SIZE = 1
-to:
-    # FLASH_SIZE = 1   or  FLASH_SIZE = 2
+```Makefile
+-    FLASH_SIZE = 1
++    # FLASH_SIZE = 1
++    # or  
++    FLASH_SIZE = 2
 ```
 <br>Change  esp-homekit-devices/sdk/esp-open-rtos-rsf/parameters.mk  line:33
 
