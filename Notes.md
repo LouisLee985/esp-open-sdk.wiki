@@ -9,7 +9,7 @@
 #define MYPRINT(str,args...) printf("%s:%d %s() "str"\n",__FILE__,__LINE__,__func__, ##args)
 ```
 2.&emsp;erase_before_upload<br> 
-  &emsp;&emsp;Creat [erase_before_upload.py](https://community.platformio.org/t/erase-flash-before-upload-in-debug-mode/23703/5) in the root project folder    
+  &emsp;Creat [erase_before_upload.py](https://community.platformio.org/t/erase-flash-before-upload-in-debug-mode/23703/5) in the root project folder    
 ```py
 Import("env")
 old_uploaderflags = env["UPLOADERFLAGS"]
