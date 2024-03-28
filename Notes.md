@@ -1,7 +1,7 @@
 <ol>
 <p><h3>Note:</h3>
-<li>modify[aa](https://stackoverflow.com/questions/15549893/modify-printfs-via-macro-to-include-file-and-line-number-information)
-[printfs via macro](https://stackoverflow.com/questions/15549893/modify-printfs-via-macro-to-include-file-and-line-number-information)
+<li>
+modify[printfs via macro](https://stackoverflow.com/questions/15549893/modify-printfs-via-macro-to-include-file-and-line-number-information)
 to include file</li>
     
 ```c++
