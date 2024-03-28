@@ -1,6 +1,6 @@
 <ol>
 <p><h3>Note:</h3>
-1.&emsp;modify [printfs via macro](https://stackoverflow.com/questions/15549893/modify-printfs-via-macro-to-include-file-and-line-number-information)
+&emsp;modify [printfs via macro](https://stackoverflow.com/questions/15549893/modify-printfs-via-macro-to-include-file-and-line-number-information)
 to include file
     
 ```c++
