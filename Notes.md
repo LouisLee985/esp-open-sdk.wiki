@@ -8,6 +8,7 @@
 #define LOG_INFO(fmt,...)       printf_P(PSTR("%s,%s,LINE%d: " fmt "\n"),__FILE__,__func__,__LINE__, ##__VA_ARGS__)
 #define MYPRINT(str,args...) printf("%s:%d %s() "str"\n",__FILE__,__LINE__,__func__, ##args)
 ```
+***
 2.&emsp;erase_before_upload<br> 
   > &emsp;Creat [erase_before_upload.py](https://community.platformio.org/t/erase-flash-before-upload-in-debug-mode/23703/5) in the root project folder    
 ```py
@@ -29,7 +30,6 @@ board = esp32dev
 framework = arduino
 extra_scripts = erase_before_upload.py
 ```
-
 ***
 
 
