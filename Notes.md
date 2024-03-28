@@ -44,7 +44,7 @@ UPLOADERFLAGS=[
 ```
 ***
 ### Issues:
-** 'No Response' after reboot/ssid_off WiFi router
+* 'No Response' after reboot/ssid_off WiFi router
 https://github.com/Mixiaoxiao/Arduino-HomeKit-ESP8266/issues/139
 <br>https://github.com/Mixiaoxiao/Arduino-HomeKit-ESP8266/issues/139#issuecomment-940078639
 <br>https://github.com/Mixiaoxiao/Arduino-HomeKit-ESP8266/issues/139#issuecomment-1040287908
