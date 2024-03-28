@@ -31,12 +31,7 @@ framework = arduino
 extra_scripts = erase_before_upload.py
 ```
 ***
-
-
-</p>
-
-<p>
-<li>Platformio auto upload:</li>
+3.&emsp;Platformio auto upload:
 .platformio\platforms\espressif8266\builder\main.py
 <br>Add line:319
     
