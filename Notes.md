@@ -1,5 +1,4 @@
-
-<h3>Note:</h3>
+### Note:
 
 1.&emsp;Modify[printfs via macro](https://stackoverflow.com/questions/15549893/modify-printfs-via-macro-to-include-file-and-line-number-information) to include file
     
@@ -44,12 +43,7 @@ UPLOADERFLAGS=[
         ],
 ```
 ***
-
-
-
-<ol>
-<p>   
-<h3>Issues:</h3>
+###Issues:
 <li>'No Response' after reboot/ssid_off WiFi router</li>
 https://github.com/Mixiaoxiao/Arduino-HomeKit-ESP8266/issues/139
 <br>https://github.com/Mixiaoxiao/Arduino-HomeKit-ESP8266/issues/139#issuecomment-940078639
