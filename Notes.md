@@ -1,5 +1,5 @@
-<ol>
-<p><h3>Note:</h3>
+
+<h3>Note:</h3>
 
 1.&emsp;modify[printfs via macro](https://stackoverflow.com/questions/15549893/modify-printfs-via-macro-to-include-file-and-line-number-information) to include file
     
@@ -10,9 +10,6 @@
 ```c++
 #define MYPRINT(str,args...) printf("%s:%d %s() "str"\n",__FILE__,__LINE__,__func__, ##args)
 ```
-</p>
-
-<p>
 
 2.&emsp;[erase_before_upload.py](https://community.platformio.org/t/erase-flash-before-upload-in-debug-mode/23703/5)
     
