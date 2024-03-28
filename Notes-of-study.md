@@ -141,8 +141,28 @@ make
 ```shell
 docker run -it --rm --name esp-open-sdk esp-sdk /bin/bash
 ```
+Set proxy in ~/.profile  or /etc/profile
+```shell
+# export ESPPORT=/dev/ttyS3
 
+# export http_proxy=http://192.168.10.118:10809
+# export https_proxy=http://192.168.10.118:10809
+# export ftp_proxy=http://192.168.10.118:10809
+# export no_proxy=localhost,127.0.0.1,::1
 
+# git config --global http.proxy socks5://192.168.10.118:10808
+# git config --global https.proxy socks5://192.168.10.118:10808
+```
 
+Set proxy for apt in /etc/apt/apt.conf
+```shell
+Acquire::http::proxy "http://192.168.10.119:10809";
+Acquire::https::proxy "http://192.168.10.119:10809";
+Acquire::ftp::proxy "ftp://192.168.10.119:10809";
+
+Acquire::http::Proxy "socks5h://192.168.10.119:10808";
+Acquire::https::Proxy "socks5h://192.168.10.119:10808";
+Acquire::socks::Proxy "socks5h://192.168.10.119:10808";
+```
 
 
