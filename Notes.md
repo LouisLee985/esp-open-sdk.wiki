@@ -61,7 +61,7 @@ esptool elf2image: error: argument --flash_size/-fs: invalid choice: '2' (choose
 -    FLASH_SIZE = 1
 +    # FLASH_SIZE = 1
 ```
-or
+&emsp;&emsp;or
 ```Makefile
 -    FLASH_SIZE = 1
 +    FLASH_SIZE = 2
