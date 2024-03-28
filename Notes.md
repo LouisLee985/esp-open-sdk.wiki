@@ -54,7 +54,7 @@ UPLOADERFLAGS=[
 <br><br>
 * When building RavenSystem/esp-homekit-devices:
 esptool elf2image: error: argument --flash_size/-fs: invalid choice: '2' (choose from '4m', '2m', '8m', '16m', '32m', '16m-c1', '32m-c1', '32m-c2')
-<br>
+
 > Edit　　esp-homekit-devices/devices/HAA/Makefile　　line:24
     
 ```Makefile
