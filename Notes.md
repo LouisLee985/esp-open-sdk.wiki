@@ -9,14 +9,6 @@
 #define MYPRINT(str,args...) printf("%s:%d %s() "str"\n",__FILE__,__LINE__,__func__, ##args)
 ```
 2.&emsp;erase_before_upload 
-Edit platformio.ini 
-```ini
-[env:esp32dev]
-platform = espressif32
-board = esp32dev
-framework = arduino
-extra_scripts = erase_before_upload.py
-```
 Creat [erase_before_upload.py](https://community.platformio.org/t/erase-flash-before-upload-in-debug-mode/23703/5) in the root project folder
     
 ```py
@@ -30,6 +22,15 @@ if index_write_flash != -1:
     #print("Replaced with: " + str(new_uploaderflags))
     env.Replace(UPLOADERFLAGS=new_uploaderflags)
 ```
+Edit platformio.ini 
+```ini
+[env:esp32dev]
+platform = espressif32
+board = esp32dev
+framework = arduino
+extra_scripts = erase_before_upload.py
+```
+
 </p>
 
 <p>
