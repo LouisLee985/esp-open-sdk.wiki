@@ -60,18 +60,19 @@ esptool elf2image: error: argument --flash_size/-fs: invalid choice: '2' (choose
 ```Makefile
 -    FLASH_SIZE = 1
 +    # FLASH_SIZE = 1
-+    # or  
+```
+or
+```Makefile
+-    FLASH_SIZE = 1
 +    FLASH_SIZE = 2
 ```
-<br>Change  esp-homekit-devices/sdk/esp-open-rtos-rsf/parameters.mk  line:33
 
+> Edit esp-homekit-devices/sdk/esp-open-rtos-rsf/parameters.mk line:33
 ```patch
 -    ESPTOOL_ARGS=-fs $(FLASH_SIZE)MB -fm $(FLASH_MODE) -ff $(FLASH_SPEED)m
-+    ESPTOOL_ARGS=-fs $(FLASH_SIZE)m -fm $(FLASH_MODE) -ff $(FLASH_SPEED)m
-    
++    ESPTOOL_ARGS=-fs $(FLASH_SIZE)m -fm $(FLASH_MODE) -ff $(FLASH_SPEED)m    
 ```
-</p>
-</ol>
+
 
 <p> 
 <h3>Discussionss:</h3>
