@@ -79,6 +79,7 @@ esptool elf2image: error: argument --flash_size/-fs: invalid choice: '2' (choose
 ```patch 
 +    *sdklib*:*(.irom.* .irom.*.* .irom0.*)
 ```
+
 ### Discussionss:
 [Moes Electric Floor Heater BHT-002-GB (#1834)](https://github.com/RavenSystem/esp-homekit-devices/discussions/1834)
 ```json
