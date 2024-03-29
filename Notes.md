@@ -74,8 +74,8 @@ esptool elf2image: error: argument --flash_size/-fs: invalid choice: '2' (choose
 ```
 * ./build/sdklib/libwpa.a(wpa_main.o): In function `sdk_eagle_auth_done':
 (.irom0.text+0x295): dangerous relocation: call0: call target out of range: sdk_eagle_auth_done
-sudo vim esp-open-rtos/ld/program.ld line 214 +:
-https://github.com/SuperHouse/esp-open-rtos/issues/674#issuecomment-439717688
+<br>sudo vim esp-open-rtos/ld/program.ld line 214 +:
+<br>https://github.com/SuperHouse/esp-open-rtos/issues/674#issuecomment-439717688
 ```ld 
 *sdklib*:*(.irom.* .irom.*.* .irom0.*)
 ```
