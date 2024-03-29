@@ -72,7 +72,7 @@ esptool elf2image: error: argument --flash_size/-fs: invalid choice: '2' (choose
 -    ESPTOOL_ARGS=-fs $(FLASH_SIZE)MB -fm $(FLASH_MODE) -ff $(FLASH_SPEED)m
 +    ESPTOOL_ARGS=-fs $(FLASH_SIZE)m -fm $(FLASH_MODE) -ff $(FLASH_SPEED)m    
 ```
-*./build/sdklib/libwpa.a(wpa_main.o): In function `sdk_eagle_auth_done':
+* ./build/sdklib/libwpa.a(wpa_main.o): In function `sdk_eagle_auth_done':
 (.irom0.text+0x295): dangerous relocation: call0: call target out of range: sdk_eagle_auth_done
 sudo vim esp-open-rtos/ld/program.ld line 214 +:
 ```ld 
