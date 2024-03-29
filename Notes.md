@@ -57,12 +57,12 @@ esptool elf2image: error: argument --flash_size/-fs: invalid choice: '2' (choose
 
 >> Edit　　esp-homekit-devices/devices/HAA/Makefile　　line:24
     
-```Makefile
+```patch
 -    FLASH_SIZE = 1
 +    # FLASH_SIZE = 1
 ```
 &emsp;&emsp;or
-```Makefile
+```patch
 -    FLASH_SIZE = 1
 +    FLASH_SIZE = 2
 ```
@@ -76,7 +76,7 @@ esptool elf2image: error: argument --flash_size/-fs: invalid choice: '2' (choose
 (.irom0.text+0x295): dangerous relocation: call0: call target out of range: sdk_eagle_auth_done
 <br>sudo vim esp-open-rtos/ld/program.ld line 214 +:
 <br>https://github.com/SuperHouse/esp-open-rtos/issues/674#issuecomment-439717688
-```ld 
+```patch 
 +    *sdklib*:*(.irom.* .irom.*.* .irom0.*)
 ```
 ### Discussionss:
