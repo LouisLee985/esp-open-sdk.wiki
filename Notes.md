@@ -76,7 +76,8 @@ esptool elf2image: error: argument --flash_size/-fs: invalid choice: '2' (choose
 (.irom0.text+0x295): dangerous relocation: call0: call target out of range: sdk_eagle_auth_done
 <br>
 
-> > [sudo vim esp-open-rtos/ld/program.ld](<br>https://github.com/SuperHouse/esp-open-rtos/issues/674#issuecomment-439717688)  line 214 :
+> > [sudo vim esp-open-rtos/ld/program.ld line 214 :](<br>https://github.com/SuperHouse/esp-open-rtos/issues/674#issuecomment-439717688)
+
 ```patch 
 +    *sdklib*:*(.irom.* .irom.*.* .irom0.*)
 ```
