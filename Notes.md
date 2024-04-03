@@ -117,7 +117,7 @@ make
 docker run -it --rm --name esp-open-sdk esp-sdk /bin/bash
 ```
 ### Set proxy 
-<br>in ~/.profile  or /etc/profile
+> in ~/.profile  or /etc/profile
 ```shell
 # export ESPPORT=/dev/ttyS3
 
@@ -130,7 +130,7 @@ docker run -it --rm --name esp-open-sdk esp-sdk /bin/bash
 # git config --global https.proxy socks5://192.168.10.118:10808
 ```
 
-> > Set proxy for apt in /etc/apt/apt.conf
+> for apt in /etc/apt/apt.conf
 ```shell
 Acquire::http::proxy "http://192.168.10.119:10809";
 Acquire::https::proxy "http://192.168.10.119:10809";
