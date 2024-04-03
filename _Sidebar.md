@@ -8,9 +8,8 @@
 
 **[Ubuntu22.04](Ubuntu22.04)**<br>
 
-
 **[Notes](Notes)**<br>
-[Note:](Note:)<br>
-[Issues:](Issues:)<br>
-[Discussionss:](Discussionss:)<br>
-[QR Code](QR Code)
+[Note](https://github.com/LouisLee985/esp-open-sdk/wiki/Notes#note)<br>
+[Issues](https://github.com/LouisLee985/esp-open-sdk/wiki/Notes#issues)<br>
+[Discussionss](https://github.com/LouisLee985/esp-open-sdk/wiki/Notes#discussionss)<br>
+[QR Code](https://github.com/LouisLee985/esp-open-sdk/wiki/Notes#qr-code)
