@@ -12,4 +12,5 @@
 [Note](https://github.com/LouisLee985/esp-open-sdk/wiki/Notes#note)<br>
 [Issues](https://github.com/LouisLee985/esp-open-sdk/wiki/Notes#issues)<br>
 [Discussionss](https://github.com/LouisLee985/esp-open-sdk/wiki/Notes#discussionss)<br>
-[QR Code](https://github.com/LouisLee985/esp-open-sdk/wiki/Notes#qr-code)
+[QR Code](https://github.com/LouisLee985/esp-open-sdk/wiki/Notes#qr-code)<br>
+[Set proxy](https://github.com/LouisLee985/esp-open-sdk/wiki/Notes#set-proxy)
