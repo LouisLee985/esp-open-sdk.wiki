@@ -116,7 +116,8 @@ make
 ```shell
 docker run -it --rm --name esp-open-sdk esp-sdk /bin/bash
 ```
-> > Set proxy in ~/.profile  or /etc/profile
+### Set proxy 
+<br>in ~/.profile  or /etc/profile
 ```shell
 # export ESPPORT=/dev/ttyS3
 
