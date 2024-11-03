@@ -91,6 +91,8 @@ https://github.com/RavenSystem/esp-homekit-devices/issues/891
 ```
 >> Parameter „ d „ sets the temperature deadband [°C].set it to 5 degrees, when the temperature drops, the heating will turn on.
 
+https://github.com/RavenSystem/esp-homekit-devices/discussions/2118
+
 ***
 ### QR Code
 [X-HM://00KVW5QWXAAAA](https://project-chip.github.io/connectedhomeip/qrcode.html?data=X-HM://00KVW5QWXAAAA)
