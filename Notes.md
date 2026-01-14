@@ -101,6 +101,10 @@ https://github.com/RavenSystem/esp-homekit-devices/discussions/2118
 ```
 {"r":[[12,1,0.25],[12,0,0.5],[12,1,0.75],[12,0,1],[12,1,1.25]]}
 ```
+Esp32 [Lock Mechanism](https://github.com/RavenSystem/esp-homekit-devices/wiki/lock-mechanism)
+```
+{"c":{"io":[[[2,15],2],[[0],6,1],[[22],6,0,1]],"l":2,"b":[[0,5]]},"a":[{"0":{"r":[[15,0,1.5],[15,1,0.5],[15,1,2]]},"1":{"r":[[15]]},"t":4,"i":8,"b":[[22,0]]}]}
+```
 ILONDA Automatic fish feeder #1670
 <br>
 https://github.com/RavenSystem/esp-homekit-devices/discussions/1670
